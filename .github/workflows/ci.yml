@@ -20,7 +20,7 @@ jobs:
         mode: [debug, release]
 
     steps:
-      - name: Checkout
+      - name: Checkout repository
         uses: actions/checkout@v7
         with:
           persist-credentials: false
@@ -28,7 +28,20 @@ jobs:
       - name: Install dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y cmake ninja-build g++ clang-tidy
+          sudo apt-get install -y g++ clang-tidy
+
+      - name: Setup CMake and Ninja
+        uses: lukka/get-cmake@v4.5.0
+        with:
+          cmakeVersion: '4.5.0'
+          ninjaVersion: '1.13.2'
+
+      - name: Verify toolchain
+        run: |
+          cmake --version
+          ninja --version
+          g++ --version
+          clang-tidy --version
 
       - name: Build
         run: bash scripts/build.sh ${{ matrix.mode }}
