@@ -10,4 +10,4 @@ project(
 
 include(cmake/CompileFlags.cmake)
 
-add_executable(Recorder WCS/main.cc)
+add_executable(Recorder WCS/main.cc WCS/Application.cc)

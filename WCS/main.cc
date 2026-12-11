@@ -1,11 +1,13 @@
+#include "Application.hpp"
 #include <cstdio>
 #include <cstdlib>
 #include <exception>
-#include <print>
 
-int main()
+int main(void)
 try {
-	std::println("Hello world");
+	auto Appllciation = std::make_unique<WCS::Application>();
+	Appllciation->Run();
+
 	return EXIT_SUCCESS;
 } catch (const std::exception &e) {
 	std::fprintf(stderr, "Fatal error: %s\n", e.what());
