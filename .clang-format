@@ -9,7 +9,7 @@ ColumnLimit: 100
 
 BreakBeforeBraces: Linux
 IndentCaseLabels: false
-IndentNamespace: None
+NamespaceIndentation: None
 
 PointerAlignment: Right
 ReferenceAlignment: Right
@@ -30,5 +30,6 @@ AlignConsecutiveAssignments: false
 AlignConsecutiveDeclarations: false
 
 MaxEmptyLinesToKeep: 1
+LineEnding: LF
 InsertNewlineAtEOF: true
 ReflowComments: false
