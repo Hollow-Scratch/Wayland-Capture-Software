@@ -5,8 +5,8 @@
 
 int main(void)
 try {
-	auto Appllciation = std::make_unique<WCS::Application>();
-	Appllciation->Run();
+	WCS::Application App;
+	App.Run();
 
 	return EXIT_SUCCESS;
 } catch (const std::exception &e) {
