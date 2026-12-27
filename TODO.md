@@ -1,14 +1,47 @@
-TODO
+# TODO
 
 Build System
 
-- [x] up CMake
-- [x] .clang-format
-- [x] .clang-tidy
-- [x] debug and release configurations
+--- CMake
+--- .clang-format
+--- .clang-tidy
+--- Debug and release configurations
 
 Core
 
-- [ ] Implement Logging
-- [ ] Implement error handling
-- [ ] Intialize resource cleanup
+--- Logging
+--- Error handling
+--- Resource management
+--- Graceful shutdown
+
+Desktop Portal
+
+--- D-Bus connection
+--- Session creation
+--- Source selection
+--- Session startup
+--- PipeWire remote connection
+
+Capture
+
+--- PipeWire initialization
+--- Stream connection
+--- Format negotiation
+--- Frame acquisition
+--- Timestamp management
+
+Encoding
+
+--- FFmpeg initialization
+--- Pixel format conversion
+--- H.264 encoding
+--- MKV muxing
+--- Encoder flushing
+
+Future
+
+--- Audio recording
+--- Hardware acceleration
+--- Ring buffer
+--- Multithreaded encoding
+--- Vulkan capture layer
